@@ -71,7 +71,10 @@
     "tslib": "2.6.3"
   },
   "resolutions": {
+    "@grafana/ui/react-router-dom-v5-compat": "npm:react-router-dom@7.18.8",
     "@opentelemetry/core": "2.8.0",
+    "@react-aria/dialog@npm:3.5.21": "3.6.1",
+    "@react-aria/overlays@npm:3.25.0": "3.32.1",
     "basic-ftp": "6.2.3",
     "dompurify": "3.5.2",
     "glob@npm:^10.4.1": "14.0.6",
