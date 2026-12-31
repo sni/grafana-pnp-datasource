@@ -37,7 +37,7 @@ buildgrafanacompat:
 	$(DOCKER)    --name $(PLUGINNAME)-buildsign    node:$(NODEVERSION) bash -c "$(YARN) install && npx --yes @grafana/levitate@latest is-compatible --path /src/src//module.ts --target @grafana/data@$(GRAFANA_COMPAT_TARGET),@grafana/ui@$(GRAFANA_COMPAT_TARGET),@grafana/runtime@$(GRAFANA_COMPAT_TARGET)"
 
 buildaudit:
-	$(DOCKER)    --name $(PLUGINNAME)-buildaudit   node:$(NODEVERSION) bash -c "$(YARN) install && $(YARN) npm audit"
+	$(DOCKER)    --name $(PLUGINNAME)-buildaudit   node:$(NODEVERSION) bash -c "$(YARN) install && $(YARN) npm audit --recursive --no-deprecations"
 
 # runs the same lockfile scan the grafana release validator runs (osv-scanner / osv.dev)
 buildosv:
